@@ -30,10 +30,8 @@ subscribe: false
 
 # Build settings
 # theme: minima
-theme: jekyll-theme-hamilton
 plugins:
   - jekyll-feed
-  - jekyll-theme-hamilton
   - jekyll-remote-theme
 
 remote_theme: ngzhio/jekyll-theme-hamilton
