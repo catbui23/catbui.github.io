@@ -1,0 +1,345 @@
+/* ========================================
+   TABLE BASE
+   ======================================== */
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    table-layout: fixed;
+    margin: 1.5rem 0;
+
+    /* Remove all borders */
+    border: none;
+
+    th,
+    td {
+        border: none;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    /* Table headers */
+    th {
+        width: 20%;
+        text-align: left;
+        vertical-align: top;
+        font-weight: 700;
+        padding: 0.75rem 1rem 0.75rem 0;
+    }
+
+    /* Table content */
+    td {
+        width: 80%;
+        vertical-align: top;
+        padding: 0.75rem 0;
+    }
+
+    /* Remove alternating row colors */
+    tr,
+    tr:nth-child(even),
+    tr:nth-child(odd) {
+        background: transparent;
+    }
+
+    /* Remove unnecessary spacing */
+    tr:first-child th,
+    tr:first-child td {
+        padding-top: 0;
+    }
+
+    tr:last-child th,
+    tr:last-child td {
+        padding-bottom: 0;
+    }
+}
+
+
+/* ========================================
+   SHARED CONTENT STYLES
+   ======================================== */
+
+/* Job title / Degree name */
+.entry-title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Company / University */
+.entry-organization {
+    font-weight: 400;
+    font-size: 0.95rem;
+    margin: 0.2rem 0;
+}
+
+/* Working period / Study period */
+.entry-meta {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 0;
+    vertical-align: top;
+}
+
+/* Program / Thesis / Additional details */
+.entry-description {
+    font-size: 0.9rem;
+    margin: 0.35rem 0;
+}
+
+/* Supervisor list */
+.entry-list {
+    margin: 0.35rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+}
+
+/* Email / Personal website */
+.entry-link {
+    text-decoration: none;
+}
+
+.entry-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   INFORMATION TABLE
+   ======================================== */
+
+.information-table {
+    /* Reserved for work-specific styles */
+}
+
+
+/* ========================================
+   WORK TABLE
+   ======================================== */
+
+.work-table {
+    /* Reserved for work-specific styles */
+}
+
+
+/* ========================================
+   EDUCATION TABLE
+   ======================================== */
+
+.education-table {
+    /* Reserved for education-specific styles */
+}
+
+/* ========================================
+   EDUCATION DETAILS
+   ======================================== */
+
+/* Academic program */
+.entry-program {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    margin: 0.15rem 0 0.75rem;
+}
+
+/* Thesis */
+.entry-thesis {
+    margin: 0.5rem 0 0.75rem;
+
+    p {
+        font-size: 0.85rem;
+        font-style: italic;
+        margin: 0.15rem 0 0;
+    }
+}
+
+/* Supervisors */
+.entry-supervisors {
+    margin: 0.5rem 0 0;
+
+    .entry-label {
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+}
+
+/* Shared labels */
+.entry-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* Supervisor list */
+.entry-list {
+    margin: 0.2rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+
+    li {
+        margin: 0;
+        padding: 0;
+        font-weight: 500;
+    }
+}
+
+
+/* ========================================
+   PUBLICATION TABLE
+   ======================================== */
+
+.publication-table {
+
+    /* Paper title */
+    .publication-title {
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+    /* Authors */
+    .publication-authors {
+        font-size: 0.85rem;
+        margin: 0.25rem 0;
+        line-height: 1.5;
+
+        strong {
+            font-weight: 700;
+        }
+    }
+
+    /* Publication venue */
+    .publication-venue {
+        font-size: 0.85rem;
+        font-style: italic;
+        opacity: 0.7;
+        margin: 0.25rem 0 0.5rem;
+    }
+
+    /* ========================================
+       PUBLICATION ACTIONS
+       ======================================== */
+
+    .publication-actions {
+        display: block !important;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    /* All buttons in one horizontal row */
+    .publication-action-row {
+        display: flex !important;
+        flex-flow: row nowrap !important;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0.4rem;
+        width: 100%;
+    }
+
+    /* ABS button */
+    .publication-action-row .publication-abstract {
+        display: inline-flex !important;
+        flex: 0 0 auto !important;
+        width: auto !important;
+        max-width: max-content;
+        margin: 0 !important;
+    }
+
+    /* ABS label */
+    .publication-abstract summary {
+        display: inline-block !important;
+        width: auto !important;
+        white-space: nowrap;
+        cursor: pointer;
+        list-style: none;
+    }
+
+    .publication-abstract summary::-webkit-details-marker {
+        display: none;
+    }
+
+    /* PDF / GitHub / Demo */
+    .publication-action-row .publication-button {
+        display: inline-flex !important;
+        flex: 0 0 auto !important;
+        width: auto !important;
+        white-space: nowrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Abstract content */
+    .abstract-content {
+        display: none;
+        width: 100%;
+        box-sizing: border-box;
+
+        padding: 0.75rem 1rem;
+        margin-top: 0.5rem;
+
+        border: 1px dashed currentColor;
+        border-radius: 5px;
+
+        font-size: 0.85rem;
+        line-height: 1.6;
+        opacity: 0.85;
+
+        text-align: justify;
+        hyphens: none;
+        overflow-wrap: normal;
+        word-break: normal;
+
+        p {
+            margin: 0;
+            text-align: justify;
+            hyphens: none;
+            overflow-wrap: normal;
+            word-break: normal;
+        }
+    }
+
+    /* Expand below the button row */
+    .publication-actions:has(.publication-abstract[open]) .abstract-content {
+        display: block;
+    }
+
+    /* Shared button appearance */
+    .publication-button,
+    .publication-abstract summary {
+        font-family: inherit;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.2rem 0.65rem;
+        border: 1px solid currentColor;
+        border-radius: 4px;
+        text-decoration: none;
+        line-height: 1.5;
+        opacity: 0.75;
+        transition: opacity 0.2s ease;
+    }
+
+    .publication-button:hover,
+    .publication-abstract summary:hover {
+        opacity: 1;
+        text-decoration: none;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media screen and (max-width: 600px) {
+    .profile-table {
+        th {
+            width: 30%;
+            padding-right: 0.5rem;
+        }
+
+        td {
+            width: 70%;
+        }
+    }
+}
