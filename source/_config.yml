@@ -23,7 +23,7 @@ email: builegiacat@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   The website serves as a personal space to showcase my academic and professional background, document my work, and share my interests.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: https://catbui23.github.io # the base hostname & protocol for your site, e.g. http://example.com
+url: https:// # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 github_username:  catbui23
 subscribe: false
