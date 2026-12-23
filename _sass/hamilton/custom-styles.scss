@@ -44,3 +44,47 @@ code {
   font-family: "Roboto Mono", monospace;
   font-optical-sizing: auto;
 }
+
+
+/* Home page only */
+
+.intro-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.intro-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 3rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.intro-para {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.intro-para p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.profile-section {
+    flex: 0 1 30%;
+    min-width: 0;
+    max-width: 30%;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* End home page only */
